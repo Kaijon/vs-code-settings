@@ -1,0 +1,7 @@
+{
+    "remote.autoForwardPortsSource": "hybrid",
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "containers.environment": {
+      "DOCKER_HOST": "tcp://localhost:2375"
+    }
+}
